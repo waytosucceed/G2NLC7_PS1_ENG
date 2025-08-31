@@ -1,0 +1,259 @@
+{
+  "heading": "Rhyming Words",
+  "topics": [
+    {
+      "heading": "Rhyming Words",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "What rhymes with 'big'?",
+    "options": [
+      { "text": "Small" },
+      { "text": "Large" },
+      { "text": "Huge" },
+      { "text": "Pig" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 2,
+    "question": "Which word does not rhyme with 'rain'?",
+    "options": [
+      { "text": "Pain" },
+      { "text": "Train" },
+      { "text": "Main" },
+      { "text": "Shine" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 3,
+    "question": "In 'The cat sat on a mat', which words rhyme?",
+    "options": [
+      { "text": "The and cat" },
+      { "text": "Sat and on" },
+      { "text": "Cat, sat, and mat" },
+      { "text": "On and a" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": "What rhymes with 'blue'?",
+    "options": [
+      { "text": "Red" },
+      { "text": "Green" },
+      { "text": "Yellow" },
+      { "text": "New" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 5,
+    "question": "Which word rhymes with 'hop'?",
+    "options": [
+      { "text": "Jump" },
+      { "text": "Skip" },
+      { "text": "Top" },
+      { "text": "Run" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": "Which word makes the duck go 'quack'?",
+    "options": [
+      { "text": "Back" },
+      { "text": "Quick" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": "Find the rhyming word for the highlighted word:<br> If a <b style='color:blue'>fish</b> could wish, what might it want?",
+    "options": [
+      { "text": "A dish" },
+      { "text": "A boat" },
+      { "text": "A hook" },
+      { "text": "A net" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": "Find the rhyming word for the highlighted word:<br> What does a <b style='color:blue'>goat</b> like to wear on its feet?",
+    "options": [
+      { "text": "Socks" },
+      { "text": "Shoes" },
+      { "text": "Boots" },
+      { "text": "Coat" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 9,
+    "question": "Find the rhyming word for the highlighted word:<br> If a <b style='color:blue'>bear</b> doesn't have a chair, where might it sit?",
+    "options": [
+      { "text": "Stair" },
+      { "text": "Table" },
+      { "text": "Ground" },
+      { "text": "Tree" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": "Pick the correct spelling:",
+    "options": [
+      { "text": "howse" },
+      { "text": "house" },
+      { "text": "hawse" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": "Find the rhyming word for the highlighted word:<br> If a <b style='color:blue'>bee</b> could see, what might it spot?",
+    "options": [
+      { "text": "Hive" },
+      { "text": "Flower" },
+      { "text": "Tree" },
+      { "text": "Honey" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "question": "Find the rhyming word for the highlighted word:<br> If a <b style='color:blue'>pig</b> is <b style='color:blue'>big</b>, what might it wear?",
+    "options": [
+      { "text": "Wig" },
+      { "text": "Hat" },
+      { "text": "Scarf" },
+      { "text": "Shoes" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": "Which spelling is correct?",
+    "options": [
+      { "text": "book" },
+      { "text": "buk" },
+      { "text": "buke" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": "Fill in the blank with the rhyming word of the highlighted word:<br> The little <b style='color:blue'>mouse</b> built a tiny _____.",
+    "options": [
+      { "text": "car" },
+      { "text": "house" },
+      { "text": "tree" },
+      { "text": "ball" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": "Fill in the blank with the rhyming word of the highlighted word:<br> The happy <b style='color:blue'>frog</b> jumped over the _____.",
+    "options": [
+      { "text": "log" },
+      { "text": "river" },
+      { "text": "stone" },
+      { "text": "grass" }
+    ],
+    "answer":0
+  },
+  {
+    "questionNo": 16,
+    "question": "Pick the right spelling:",
+    "options": [
+      { "text": "schol" },
+      { "text": "school" },
+      { "text": "scool" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "question": "Fill in the blank with the rhyming word of the highlighted word:<br> The big brown <b style='color:blue'>bear</b> sat on a _____.",
+    "options": [
+      { "text": "rock" },
+      { "text": "log" },
+      { "text": "chair" },
+      { "text": "bed" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 18,
+    "question": "Fill in the blank with the rhyming word of the highlighted word:<br> The fast <b style='color:blue'>train</b> ran through the _____.",
+    "options": [
+      { "text": "town" },
+      { "text": "forest" },
+      { "text": "rain" },
+      { "text": "field" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 19,
+    "question": "Fill in the blank with the rhyming word of the highlighted word:<br> The happy <b style='color:blue'>clown</b> wore a funny _____.",
+    "options": [
+      { "text": "hat" },
+      { "text": "shoe" },
+      { "text": "shirt" },
+      { "text": "gown" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 20,
+    "question": "Fill in the blank with the rhyming word of the highlighted word:<br> The little <b style='color:blue'>goat</b> rode on a _____.",
+    "options": [
+      { "text": "car" },
+      { "text": "bike" },
+      { "text": "boat" },
+      { "text": "train" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 21,
+    "question": "What are stripes?",
+    "options": [
+      { "text": "Circles of colour" },
+      { "text": "Long, narrow lines of colour" },
+      { "text": "Big spots on animals" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 22,
+    "question": "Who is a zookeeper?",
+    "options": [
+      { "text": "A person who sells tickets at the zoo" },
+      { "text": "A person who takes care of animals at the zoo" },
+      { "text": "A person who paints pictures of animals" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 23,
+    "question": "Which of these is a rule?",
+    "options": [
+      { "text": "Running as fast as you can in the playground" },
+      { "text": "Eating ice cream before dinner" },
+      { "text": "Walking quietly in the library" }
+    ],
+    "answer": 2
+  }
+]
+
+
+
+
+    }
+  ]
+}
